@@ -1,5 +1,5 @@
-import { connectDB } from "../../../lib/mongodb";
 import Todo from "@/models/todo";
+import { connectDB } from "../../../lib/mongodb";
 
 export async function POST(req: Request) {
   try {

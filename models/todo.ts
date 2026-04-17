@@ -1,4 +1,4 @@
-import mongoose from "mongoose";
+import mongoose, { model, models } from "mongoose";
 
 const TodoSchema = new mongoose.Schema({
   text: String,
@@ -8,4 +8,5 @@ const TodoSchema = new mongoose.Schema({
   },
 });
 
-export default mongoose.model("Todo", TodoSchema);
+const Todo = mongoose.models.Todo || mongoose.model("Todo", TodoSchema);
+export default Todo;
